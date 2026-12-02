@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <script>try{var t=localStorage.getItem("stryke-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.dataset.theme=t;if(localStorage.getItem("stryke-rtl")==="true")document.documentElement.dir="rtl"}catch(e){}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="../assets/images/favicon/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/images/favicon/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../assets/images/favicon/favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/images/favicon/favicon-180.png">
+  <title>Checkout | STRYKE Sports</title>
+  <meta name="description" content="Complete the checkout form for your STRYKE Sports shopping bag. Explore the collection, compare sports essentials, and get ready for every session.">
+  <meta name="theme-color" content="#1769ff">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://example.com/pages/checkout.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="../assets/css/style.css" rel="stylesheet">
+  
+</head>
+<body data-page="checkout">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header data-site-header></header>
+  <main id="main-content">
+<section class="page-hero has-banner" style="background-image:linear-gradient(rgba(0,0,0,.62),rgba(0,0,0,.62)),url('../assets/images/banners/checkout-banner.jpg')"><div class="container page-hero-inner"><span class="eyebrow">Almost game time</span><h1>CHECKOUT.</h1><p>Enter your delivery details to place your order.</p></div></section><section class="section"><div class="container"><div class="cart-layout"><form class="form-card" data-checkout-form><span class="eyebrow">Delivery details</span><h3 style="margin:10px 0 22px">WHERE SHOULD WE SEND IT?</h3><div class="form-grid"><div class="field"><label for="full-name">Full name</label><input id="full-name" name="name" required placeholder="Full name"></div><div class="field"><label for="checkout-email">Email</label><input id="checkout-email" type="email" name="email" required placeholder="you@example.com"></div><div class="field"><label for="checkout-phone">Phone</label><input id="checkout-phone" name="phone" required pattern="[0-9+\(\)\- ]{8,}" placeholder="(555) 123-4567"></div><div class="field"><label for="checkout-pin">ZIP code</label><input id="checkout-pin" name="zip" required pattern="[0-9]{5}(-[0-9]{4})?" inputmode="numeric" placeholder="5-digit ZIP code"></div><div class="field full"><label for="checkout-address">Address</label><textarea id="checkout-address" name="address" required placeholder="Street address, apt / suite"></textarea></div><div class="field"><label for="checkout-city">City</label><input id="checkout-city" name="city" required placeholder="City"></div><div class="field"><label for="checkout-state">State</label><input id="checkout-state" name="state" required placeholder="State (e.g. TX)"></div><div class="field full"><label for="payment-method">Payment method</label><select id="payment-method" required><option value="">Choose a method</option><option>Credit / debit card</option><option>PayPal</option><option>Apple Pay</option></select></div><div class="field full"><button class="btn" type="submit">Place order <i data-lucide="arrow-up-right"></i></button><div class="form-message" data-checkout-message></div><p class="form-note">You will confirm payment at the final step.</p></div></div></form><aside class="cart-summary"><h3>Your order</h3><div data-checkout-summary></div><a class="text-action" href="cart.html">Edit bag</a></aside></div></div></section>
+</main>
+  <footer class="site-footer" data-site-footer></footer>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

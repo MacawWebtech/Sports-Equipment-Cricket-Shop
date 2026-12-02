@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <script>try{var t=localStorage.getItem("stryke-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.dataset.theme=t;if(localStorage.getItem("stryke-rtl")==="true")document.documentElement.dir="rtl"}catch(e){}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="../assets/images/favicon/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/images/favicon/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../assets/images/favicon/favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/images/favicon/favicon-180.png">
+  <title>Track Your Order | STRYKE Sports</title>
+  <meta name="description" content="Look up your STRYKE Sports order status using the tracking form. Check your shipment status any time.">
+  <meta name="theme-color" content="#1769ff">
+  <link href="../assets/css/style.css" rel="stylesheet">
+</head>
+<body data-page="track-order">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header data-site-header></header>
+  <main id="main-content">
+    <section class="page-hero has-banner" style="background-image:linear-gradient(rgba(0,0,0,.62),rgba(0,0,0,.62)),url('../assets/images/banners/track-order-banner.jpg')"><div class="container page-hero-inner"><span class="eyebrow">Your order, in view</span><h1>TRACK THE<br>NEXT ARRIVAL.</h1><p>Enter your order reference and email to look up a shipment. We will show you the latest status of your shipment.</p></div></section>
+    <section class="section"><div class="container"><div class="story-grid"><div><span class="eyebrow">Need a hand?</span><h2 style="margin:14px 0 20px">WE'VE GOT<br>YOUR BACK.</h2><p class="muted">Your order confirmation usually includes the reference number and email address used at checkout. If you cannot find it, contact our support team.</p><a class="btn btn-outline" href="contact.html">Contact support</a></div><form class="form-card" data-track-form><span class="eyebrow">Order lookup</span><h3 style="margin:10px 0 22px">FIND YOUR ORDER.</h3><div class="field" style="margin-bottom:18px"><label for="order-number">Order reference</label><input id="order-number" name="order" required placeholder="e.g. STK-10482"></div><div class="field" style="margin-bottom:22px"><label for="order-email">Email used at checkout</label><input id="order-email" name="email" type="email" required placeholder="you@example.com"></div><button class="btn" type="submit">Check order status <i data-lucide="arrow-up-right"></i></button><div class="form-message" id="data-track-message" data-track-message></div></form></div></div></section>
+  </main>
+  <footer class="site-footer" data-site-footer></footer>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="utf-8">
+  <script>try {var t = localStorage.getItem("stryke-theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); document.documentElement.dataset.theme = t; if (localStorage.getItem("stryke-rtl") === "true") document.documentElement.dir = "rtl"} catch (e) { }</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="../assets/images/favicon/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/images/favicon/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../assets/images/favicon/favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/images/favicon/favicon-180.png">
+  <title>Shop Sports Equipment | STRYKE Sports</title>
+  <meta name="description"
+    content="Shop cricket, football, badminton, fitness and teamwear essentials. Filter by sport, search products and sort gear at STRYKE Sports. Explore the collection,.">
+  <meta name="theme-color" content="#1769ff">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://example.com/pages/shop.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="../assets/css/style.css" rel="stylesheet">
+
+</head>
+
+<body data-page="shop">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header data-site-header></header>
+  <main id="main-content">
+    <section class="page-hero has-banner"
+      style="background-image:linear-gradient(rgba(0,0,0,.62),rgba(0,0,0,.62)),url('../assets/images/banners/shop-banner.jpg')">
+      <div class="container page-hero-inner"><span class="eyebrow">The complete collection</span>
+        <h1>FIND YOUR NEXT EDGE.</h1>
+        <p>Gear up for the game you love. Filter by sport, explore the edit and add your favorites to the bag.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="shop-layout">
+          <aside class="filter-panel">
+            <h3 style="font-size:26px">Refine your gear</h3>
+            <div class="filter-group">
+              <h4>Sport / category</h4><label class="filter-option"><input type="checkbox" value="Cricket"
+                  data-category-filter> Cricket</label><label class="filter-option"><input type="checkbox"
+                  value="Football" data-category-filter> Football</label><label class="filter-option"><input
+                  type="checkbox" value="Badminton" data-category-filter> Badminton</label><label
+                class="filter-option"><input type="checkbox" value="Fitness" data-category-filter> Fitness</label><label
+                class="filter-option"><input type="checkbox" value="Teamwear" data-category-filter> Teamwear</label>
+            </div>
+            <div class="filter-group">
+              <h4>Shopping note</h4>
+              <p class="form-note">All prices are in USD. Free shipping on orders above $75, and eligible items can
+                be returned within 7 days.</p>
+            </div><button class="text-action" type="button"
+              onclick="document.querySelectorAll('[data-category-filter]').forEach(x=>x.checked=false);document.querySelector('[data-shop-search]').value='';document.querySelector('[data-shop-sort]').value='featured';document.querySelector('[data-shop-search]').dispatchEvent(new Event('input'))">Clear
+              all filters ↗</button>
+          </aside>
+          <div>
+            <div class="shop-toolbar">
+              <p data-results-count>Showing 12 gear picks</p><label class="shop-search"> <i
+                  data-lucide="search"></i><input type="search" data-shop-search placeholder="Search products or brands"
+                  aria-label="Search products or brands"></label><select data-shop-sort aria-label="Sort products">
+                <option value="featured">Featured</option>
+                <option value="price-low">Price: low to high</option>
+                <option value="price-high">Price: high to low</option>
+                <option value="name">Name A–Z</option>
+              </select>
+            </div>
+            <div class="product-grid" data-shop-grid>
+              <div class="skeleton" style="aspect-ratio:1/1.08;border-radius:18px"></div>
+              <div class="skeleton" style="aspect-ratio:1/1.08;border-radius:18px"></div>
+              <div class="skeleton" style="aspect-ratio:1/1.08;border-radius:18px"></div>
+              <div class="skeleton" style="aspect-ratio:1/1.08;border-radius:18px"></div>
+              <div class="skeleton" style="aspect-ratio:1/1.08;border-radius:18px"></div>
+              <div class="skeleton" style="aspect-ratio:1/1.08;border-radius:18px"></div>
+              <div class="skeleton" style="aspect-ratio:1/1.08;border-radius:18px"></div>
+              <div class="skeleton" style="aspect-ratio:1/1.08;border-radius:18px"></div>
+            </div>
+            <div class="empty-state" data-shop-empty hidden>
+              <h3>No gear found.</h3>
+              <p>Try a different search or clear your filters.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer" data-site-footer></footer>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+
+</html>
